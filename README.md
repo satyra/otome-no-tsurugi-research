@@ -2,9 +2,11 @@
 
 这里收录 WorkBuddy 对《乙女の剣と秘めごとコンチェルト》中文版本的逐轮研究报告，涉及 WS2 脚本、运行时行为、图层合成和效果 22 的绘制路径。
 
+**逆向研究已暂停，最后一轮为 R51。** 我在自己的平板上用 Aether 试玩了这款游戏。人物边缘有些锯齿，整体体验已满足我的游玩需求。继续为同一目标开发独立 Runtime，还需要投入大量时间复现和验证已有功能，因此决定暂停。
+
 研究基线为 268df83。各报告保留当轮结论，后续返修可能更正早期推断。正文中的本机证据路径和复现步骤指向研究环境，公开版只收录报告。
 
-[AdvHD Runtime 源码](https://github.com/satyra/advhd-runtime) · [全游戏覆盖核对](rounds/r30/REPORT.md) · [R51 效果记录定位](rounds/r51/REPORT.md)
+[AdvHD Runtime 仓库与可玩范围](https://github.com/satyra/advhd-runtime) · [全游戏覆盖核对](rounds/r30/REPORT.md) · [R51 效果记录定位](rounds/r51/REPORT.md)
 
 ## 报告索引
 
